@@ -1,0 +1,19 @@
+Livello 0
+
+ins_[studenti].sql
+ins_[impianti].sql
+ins_[modalita].sql
+ins_[corsi_di_studio].sql
+ins_[sport].sql
+ins_[esiti_iscrizioni].sql
+ins_[eventi].sql
+ins_[stato_eventi].sql
+
+Livello 1
+
+ins_[utenti].sql
+ins_[iscrizioni_eventi].sql
+
+Livello 2
+
+ins_[tornei].sql

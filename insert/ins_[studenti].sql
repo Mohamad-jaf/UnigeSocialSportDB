@@ -1,0 +1,28 @@
+INSERT INTO public.studenti (
+    username, nome, cognome, anno_di_nascita, luogo_di_nascita, foto, telefono, matricola, "[corsi_di_studio]_nome")
+VALUES 
+    ('jdoe1', 'John', 'Doe', 2000, 'Genova', NULL, '0101111111', 'S001', 'Statistica'),
+    ('asmith1', 'Anna', 'Smith', 2001, 'Genova', NULL, '0102222222', 'S002', 'Matematica'),
+    ('bwhite1', 'Brian', 'White', 1999, 'Genova', NULL, '0103333333', 'S003', 'Fisica'),
+    ('clark1', 'Clara', 'Clark', 2002, 'Genova', NULL, '0104444444', 'S004', 'Informatica'),
+    ('ddavis1', 'David', 'Davis', 2000, 'Genova', NULL, '0105555555', 'S005', 'Statistica'),
+    ('emiller1', 'Eva', 'Miller', 2001, 'Genova', NULL, '0106666666', 'S006', 'Matematica'),
+    ('fthomas1', 'Frank', 'Thomas', 1998, 'Genova', NULL, '0107777777', 'S007', 'Fisica'),
+    ('gjones1', 'Grace', 'Jones', 2002, 'Genova', NULL, '0108888888', 'S008', 'Informatica'),
+    ('hlee1', 'Henry', 'Lee', 1999, 'Genova', NULL, '0109999999', 'S009', 'Statistica'),
+    ('ikim1', 'Ivy', 'Kim', 2000, 'Genova', NULL, '0100000000', 'S010', 'Matematica'),
+    ('jdoe2', 'Jack', 'Doe', 2001, 'Genova', NULL, '0111111111', 'S011', 'Fisica'),
+    ('asmith2', 'Alice', 'Smith', 2002, 'Genova', NULL, '0112222222', 'S012', 'Informatica'),
+    ('bwhite2', 'Bella', 'White', 1998, 'Genova', NULL, '0113333333', 'S013', 'Statistica'),
+    ('clark2', 'Carter', 'Clark', 2001, 'Genova', NULL, '0114444444', 'S014', 'Matematica'),
+    ('ddavis2', 'Diana', 'Davis', 1999, 'Genova', NULL, '0115555555', 'S015', 'Fisica'),
+    ('emiller2', 'Ethan', 'Miller', 2000, 'Genova', NULL, '0116666666', 'S016', 'Informatica'),
+    ('fthomas2', 'Fiona', 'Thomas', 2002, 'Genova', NULL, '0117777777', 'S017', 'Statistica'),
+    ('gjones2', 'Gina', 'Jones', 1998, 'Genova', NULL, '0118888888', 'S018', 'Matematica'),
+    ('hlee2', 'Hannah', 'Lee', 2001, 'Genova', NULL, '0119999999', 'S019', 'Fisica'),
+    ('ikim2', 'Ian', 'Kim', 1999, 'Genova', NULL, '0110000000', 'S020', 'Informatica'),
+    ('jdoe3', 'Jake', 'Doe', 2002, 'Genova', NULL, '0121111111', 'S021', 'Statistica'),
+    ('asmith3', 'Aaron', 'Smith', 2000, 'Genova', NULL, '0122222222', 'S022', 'Matematica'),
+    ('bwhite3', 'Blake', 'White', 2001, 'Genova', NULL, '0123333333', 'S023', 'Fisica'),
+    ('clark3', 'Catherine', 'Clark', 1998, 'Genova', NULL, '0124444444', 'S024', 'Informatica'),
+    ('ddavis3', 'Derek', 'Davis', 2000, 'Genova', NULL, '0125555555', 'S025', 'Statistica');
